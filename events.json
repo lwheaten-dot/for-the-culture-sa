@@ -104,8 +104,9 @@
   "city": "San Antonio",
   "cat": "Game Nights",
   "price": "See event page",
-  "desc": "Bingo, tacos and a house drink. Every Tuesday.",
-  "url": ""
+  "desc": "Bingo, tacos and a house drink.",
+  "url": "",
+  "when": "Tuesdays Dec 15, 22, 29 & Jan 5 · 7:00–11:00 PM"
  },
  {
   "date": "2026-12-16",
@@ -153,7 +154,8 @@
   "cat": "Nightlife",
   "price": "$35 bottle and board",
   "desc": "Weekly Wednesday wine night with smooth R&B curated by D Krisp. Weekly night, check before you go.",
-  "url": ""
+  "url": "",
+  "when": "Wednesdays Dec 16, 23, 30 & Jan 6 · 8:00 PM–1:00 AM"
  },
  {
   "date": "2026-12-17",
@@ -165,7 +167,8 @@
   "cat": "Church",
   "price": "See event page",
   "desc": "Midday Advent devotion at Second Baptist.",
-  "url": "https://secondbaptistsat.org/events/"
+  "url": "https://secondbaptistsat.org/events/",
+  "when": "Thu Dec 17 & Thu Dec 24 · 11:00 AM–12:00 PM"
  },
  {
   "date": "2026-12-17",
@@ -201,7 +204,8 @@
   "cat": "Live Music",
   "price": "See event page",
   "desc": "Thursday neo-soul, poetry, R&B and hip-hop night with Chef Drea's Hot Plates. Weekly night, check before you go.",
-  "url": ""
+  "url": "",
+  "when": "Thu Dec 17 & Thu Jan 7 · 9:00 PM–1:00 AM"
  },
  {
   "date": "2026-12-18",
@@ -224,8 +228,9 @@
   "city": "San Antonio",
   "cat": "Comedy",
   "price": "See event page",
-  "desc": "Stand-up by Michael Blackson, the African King of Comedy. Two shows.",
-  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
+  "desc": "Stand-up by Michael Blackson, the African King of Comedy.",
+  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF",
+  "when": "Fri & Sat, Dec 18 & 19 · 7:00 & 9:30 PM"
  },
  {
   "date": "2026-12-18",
@@ -248,8 +253,9 @@
   "city": "Universal City",
   "cat": "Live Music",
   "price": "See event page",
-  "desc": "Grown-folks Friday: old school, Southern soul and blues, 80s and 90s R&B.",
-  "url": "https://www.tripledoubleloungeandvenue.com/event-details/no-skip-fridays-2026-12-18-20-00"
+  "desc": "Grown-folks Friday: old school, Southern soul and blues, 80s and 90s R&B. Dec 25 is Christmas Night. Weekly night, check before you go.",
+  "url": "https://www.tripledoubleloungeandvenue.com/event-details/no-skip-fridays-2026-12-18-20-00",
+  "when": "Fridays Dec 18, Dec 25 (Christmas Night) & Jan 8 · 8:00 PM–12:00 AM"
  },
  {
   "date": "2026-12-19",
@@ -310,18 +316,6 @@
   "price": "$15 presale / $25 door",
   "desc": "Sneaker bingo, finish the lyrics, name that song and a sneaker runway with hip-hop and R&B DJs.",
   "url": "https://www.eventbrite.com/e/vibes-kicks-experience-tickets-2004165398658"
- },
- {
-  "date": "2026-12-19",
-  "time": "7:00 PM & 9:30 PM",
-  "title": "Michael Blackson",
-  "venue": "Laugh Out Loud San Antonio",
-  "address": "618 NW Loop 410",
-  "city": "San Antonio",
-  "cat": "Comedy",
-  "price": "See event page",
-  "desc": "Stand-up by Michael Blackson, the African King of Comedy. Two shows.",
-  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
  },
  {
   "date": "2026-12-19",
@@ -408,42 +402,6 @@
   "url": "https://thecarver.org/event/"
  },
  {
-  "date": "2026-12-22",
-  "time": "7:00 PM - 11:00 PM",
-  "title": "Taco Tuesday: Hip-Hop & R&B Bingo",
-  "venue": "The Scene Restaurant & Lounge",
-  "address": "4435 Rittiman Rd",
-  "city": "San Antonio",
-  "cat": "Game Nights",
-  "price": "See event page",
-  "desc": "Bingo, tacos and a house drink. Every Tuesday.",
-  "url": ""
- },
- {
-  "date": "2026-12-23",
-  "time": "8:00 PM - 1:00 AM",
-  "title": "Wine Down Wednesdays at Pastiche",
-  "venue": "Pastiche",
-  "address": "1506 E Houston St",
-  "city": "San Antonio",
-  "cat": "Nightlife",
-  "price": "$35 bottle and board",
-  "desc": "Weekly Wednesday wine night with smooth R&B. Holiday week, check before you go.",
-  "url": ""
- },
- {
-  "date": "2026-12-24",
-  "time": "11:00 AM - 12:00 PM",
-  "title": "Advent Devotion",
-  "venue": "Second Baptist Church",
-  "address": "3310 E Commerce St",
-  "city": "San Antonio",
-  "cat": "Church",
-  "price": "See event page",
-  "desc": "Christmas Eve midday Advent devotion at Second Baptist.",
-  "url": "https://secondbaptistsat.org/events/"
- },
- {
   "date": "2026-12-24",
   "time": "8:00 PM",
   "title": "Alvin Perry's Christmas in the Ghetto",
@@ -466,18 +424,6 @@
   "price": "See event page",
   "desc": "Christmas Eve ugly sweater karaoke. Best-dressed crew wins a free bottle.",
   "url": ""
- },
- {
-  "date": "2026-12-25",
-  "time": "8:00 PM - 12:00 AM",
-  "title": "No Skip Fridays: Christmas Night",
-  "venue": "Triple Double Lounge",
-  "address": "310 Kitty Hawk Rd",
-  "city": "Universal City",
-  "cat": "Live Music",
-  "price": "See event page",
-  "desc": "Christmas night grown-folks Friday: Southern soul, blues and 80s/90s R&B.",
-  "url": "https://www.tripledoubleloungeandvenue.com/event-details/no-skip-fridays-2026-12-25-20-00"
  },
  {
   "date": "2026-12-26",
@@ -516,18 +462,6 @@
   "url": "https://www.eventbrite.com/o/san-antonio-naacp-youth-and-college-division-33138598687"
  },
  {
-  "date": "2026-12-29",
-  "time": "7:00 PM - 11:00 PM",
-  "title": "Taco Tuesday: Hip-Hop & R&B Bingo",
-  "venue": "The Scene Restaurant & Lounge",
-  "address": "4435 Rittiman Rd",
-  "city": "San Antonio",
-  "cat": "Game Nights",
-  "price": "See event page",
-  "desc": "Bingo, tacos and a house drink. Every Tuesday.",
-  "url": ""
- },
- {
   "date": "2026-12-30",
   "time": "7:30 PM",
   "title": "The Temptations",
@@ -538,18 +472,6 @@
   "price": "See event page",
   "desc": "R&B legends live in San Antonio.",
   "url": "https://blacksinsanantonio.com/events"
- },
- {
-  "date": "2026-12-30",
-  "time": "8:00 PM - 1:00 AM",
-  "title": "Wine Down Wednesdays at Pastiche",
-  "venue": "Pastiche",
-  "address": "1506 E Houston St",
-  "city": "San Antonio",
-  "cat": "Nightlife",
-  "price": "$35 bottle and board",
-  "desc": "Weekly Wednesday wine night with smooth R&B. Holiday week, check before you go.",
-  "url": ""
  },
  {
   "date": "2026-12-31",
@@ -578,7 +500,7 @@
  {
   "date": "2026-12-31",
   "time": "9:00 PM",
-  "title": "Watch Night Service",
+  "title": "Watch Night Service — Greater New Genesis Christian Center",
   "venue": "Greater New Genesis Christian Center",
   "address": "110 Hanna St",
   "city": "San Antonio",
@@ -590,7 +512,7 @@
  {
   "date": "2026-12-31",
   "time": "10:00 PM",
-  "title": "Watch Night Service",
+  "title": "Watch Night Service — Antioch Missionary Baptist Church",
   "venue": "Antioch Missionary Baptist Church",
   "address": "1001 N Walters St",
   "city": "San Antonio",
@@ -636,30 +558,6 @@
   "url": ""
  },
  {
-  "date": "2027-01-05",
-  "time": "7:00 PM - 11:00 PM",
-  "title": "Taco Tuesday: Hip-Hop & R&B Bingo",
-  "venue": "The Scene Restaurant & Lounge",
-  "address": "4435 Rittiman Rd",
-  "city": "San Antonio",
-  "cat": "Game Nights",
-  "price": "See event page",
-  "desc": "Bingo, tacos and a house drink. Every Tuesday, check before you go.",
-  "url": ""
- },
- {
-  "date": "2027-01-06",
-  "time": "8:00 PM - 1:00 AM",
-  "title": "Wine Down Wednesdays at Pastiche",
-  "venue": "Pastiche",
-  "address": "1506 E Houston St",
-  "city": "San Antonio",
-  "cat": "Nightlife",
-  "price": "$35 bottle and board",
-  "desc": "Weekly Wednesday wine night with smooth R&B curated by D Krisp. Weekly night, check before you go.",
-  "url": ""
- },
- {
   "date": "2027-01-07",
   "time": "6:00 PM - 8:00 PM",
   "title": "Gallery Opening: Tunde Odunlade & Tim Lister",
@@ -682,18 +580,6 @@
   "price": "$10 early bird / $15 regular",
   "desc": "Upstage Presents R&B bingo: song titles instead of numbers, a live DJ, host and mini games. 18+.",
   "url": "https://www.eventbrite.com/e/rb-bingo-at-6ixty-wings-alamo-ranch-tickets-2005731993385"
- },
- {
-  "date": "2027-01-07",
-  "time": "9:00 PM - 1:00 AM",
-  "title": "Soul Sessions SA: Neo-Soul and Poetry",
-  "venue": "Pastiche",
-  "address": "1506 E Houston St",
-  "city": "San Antonio",
-  "cat": "Live Music",
-  "price": "See event page",
-  "desc": "Thursday neo-soul, poetry, R&B and hip-hop night. Weekly night, check before you go.",
-  "url": ""
  },
  {
   "date": "2027-01-08",
@@ -728,20 +614,9 @@
   "city": "San Antonio",
   "cat": "Comedy",
   "price": "See event page",
-  "desc": "Stand-up comedy by Tony Rock. Two shows.",
-  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
- },
- {
-  "date": "2027-01-08",
-  "time": "8:00 PM - 12:00 AM",
-  "title": "No Skip Fridays",
-  "venue": "Triple Double Lounge",
-  "address": "310 Kitty Hawk Rd",
-  "city": "Universal City",
-  "cat": "Live Music",
-  "price": "See event page",
-  "desc": "Grown-folks Friday: old school, Southern soul and blues, 80s and 90s R&B. Weekly night, check before you go.",
-  "url": "https://www.tripledoubleloungeandvenue.com/event-list"
+  "desc": "Stand-up comedy by Tony Rock.",
+  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF",
+  "when": "Jan 8 & 9 · 7:00 & 9:30 PM, plus Jan 10 · 7:00 PM"
  },
  {
   "date": "2027-01-09",
@@ -768,18 +643,6 @@
   "url": "https://www.eventbrite.com/e/vip-date-night-experience-at-upstage-comedy-lounge-tickets-2004686699884"
  },
  {
-  "date": "2027-01-09",
-  "time": "7:00 PM & 9:30 PM",
-  "title": "Tony Rock",
-  "venue": "Laugh Out Loud San Antonio",
-  "address": "618 NW Loop 410",
-  "city": "San Antonio",
-  "cat": "Comedy",
-  "price": "See event page",
-  "desc": "Stand-up comedy by Tony Rock. Two shows.",
-  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
- },
- {
   "date": "2027-01-10",
   "time": "7:00 PM - 8:30 PM",
   "title": "The Quilt: Live in Concert",
@@ -790,17 +653,5 @@
   "price": "Free",
   "desc": "Celebrating the rich legacy of African American music. Part of DreamWeek.",
   "url": "https://thecarver.org/event/"
- },
- {
-  "date": "2027-01-10",
-  "time": "7:00 PM",
-  "title": "Tony Rock",
-  "venue": "Laugh Out Loud San Antonio",
-  "address": "618 NW Loop 410",
-  "city": "San Antonio",
-  "cat": "Comedy",
-  "price": "See event page",
-  "desc": "Stand-up comedy by Tony Rock.",
-  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
  }
 ]
