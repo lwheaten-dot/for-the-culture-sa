@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "7:00 PM - 11:00 PM",
-  "title": "38th Annual Delta Poinsettia Ball",
-  "venue": "Westin San Antonio North",
-  "address": "9821 Colonnade Blvd",
-  "city": "San Antonio",
-  "cat": "Divine Nine",
-  "price": "$125",
-  "desc": "Delta Sigma Theta San Antonio Alumnae elegant celebration supporting education and community service.",
-  "url": "https://blacksinsanantonio.com/events"
- },
- {
-  "date": "2026-12-12",
-  "time": "8:00 PM",
-  "title": "Celebration Winter Party",
-  "venue": "Reggae Bar",
-  "address": "826 San Pedro Ave",
-  "city": "San Antonio",
-  "cat": "Nightlife",
-  "price": "Free entry",
-  "desc": "Dancehall, soca, afrobeats and R&B, music by Premier Sound. Free entry, free parking, free welcome drink.",
-  "url": ""
- },
- {
-  "date": "2026-12-12",
-  "time": "9:00 PM - 2:00 AM",
-  "title": "Bruk It Down After Dark: Dancehall vs Hip Hop",
-  "venue": "The Avenue",
-  "address": "734 N New Braunfels Ave",
-  "city": "San Antonio",
-  "cat": "Nightlife",
-  "price": "$22.79 at the door",
-  "desc": "Young Black San Antonio diaspora night with DJ HNZ and D Krisp, food by Kai's Caribbean.",
-  "url": "https://www.gatekeepers.app/events/bruk-it-down-after-dark-dancehall-vs-hip-hop"
- },
- {
   "date": "2026-12-13",
   "time": "11:00 AM - 2:00 PM",
   "title": "Second Baptist Church 147th Anniversary",
@@ -49,18 +13,6 @@
  },
  {
   "date": "2026-12-13",
-  "time": "12:00 PM - 7:00 PM",
-  "title": "St. Philip's College Winter Village",
-  "venue": "Maverick Plaza, La Villita",
-  "address": "418 Villita St",
-  "city": "San Antonio",
-  "cat": "Family",
-  "price": "Free",
-  "desc": "Life-sized Winter Village by St. Philip's College students, gingerbread competition, live music and workshops. Runs Dec 11 to 13, Sunday hours noon to 7 PM.",
-  "url": "https://lavillitaevents.com/"
- },
- {
-  "date": "2026-12-13",
   "time": "12:00 PM - 6:00 PM",
   "title": "Soul Food Sunday Pop-Up",
   "venue": "Cocina El Jibarazo de PR",
@@ -70,6 +22,18 @@
   "price": "See event page",
   "desc": "Smack'em Gooz Kitchen pop-up ends with Soul Food Sunday.",
   "url": ""
+ },
+ {
+  "date": "2026-12-13",
+  "time": "12:00 PM - 7:00 PM",
+  "title": "St. Philip's College Winter Village",
+  "venue": "Maverick Plaza, La Villita",
+  "address": "418 Villita St",
+  "city": "San Antonio",
+  "cat": "Family",
+  "price": "Free",
+  "desc": "Life-sized Winter Village by St. Philip's College students, gingerbread competition, live music and workshops. Runs Dec 11 to 13, Sunday hours noon to 7 PM.",
+  "url": "https://lavillitaevents.com/"
  },
  {
   "date": "2026-12-13",
@@ -109,18 +73,6 @@
  },
  {
   "date": "2026-12-15",
-  "time": "6:30 PM",
-  "title": "Perspective Live 2 Christmas Celebration",
-  "venue": "ArtbyMButterfly Art Studio & Event Center",
-  "address": "4212 Thousand Oaks Dr",
-  "city": "San Antonio",
-  "cat": "Family",
-  "price": "See event page",
-  "desc": "Celebrating the Joy of Becoming. Holiday potluck, white elephant gift exchange, trivia with prizes, Christmas karaoke and live music. Families invited.",
-  "url": ""
- },
- {
-  "date": "2026-12-15",
   "time": "6:30 PM - 8:30 PM",
   "title": "Black Chamber Year-End Celebration",
   "venue": "BreathLess Event Center",
@@ -133,6 +85,18 @@
  },
  {
   "date": "2026-12-15",
+  "time": "6:30 PM",
+  "title": "Perspective Live 2 Christmas Celebration",
+  "venue": "ArtbyMButterfly Art Studio & Event Center",
+  "address": "4212 Thousand Oaks Dr",
+  "city": "San Antonio",
+  "cat": "Family",
+  "price": "See event page",
+  "desc": "Celebrating the Joy of Becoming. Holiday potluck, white elephant gift exchange, trivia with prizes, Christmas karaoke and live music. Families invited.",
+  "url": ""
+ },
+ {
+  "date": "2026-12-15",
   "time": "7:00 PM - 11:00 PM",
   "title": "Taco Tuesday: Hip-Hop & R&B Bingo",
   "venue": "The Scene Restaurant & Lounge",
@@ -142,6 +106,30 @@
   "price": "See event page",
   "desc": "Bingo, tacos and a house drink. Every Tuesday.",
   "url": ""
+ },
+ {
+  "date": "2026-12-16",
+  "time": "6:30 PM",
+  "title": "Rites of Passage Kwanzaa Program",
+  "venue": "Antioch Missionary Baptist Church",
+  "address": "1001 N Walters St",
+  "city": "San Antonio",
+  "cat": "Community",
+  "price": "See event page",
+  "desc": "First Fruits principles, a Kwanzaa historical overview, and a celebration of family, community and African-American heritage.",
+  "url": "https://antiochsat.org/antioch-events-announcements-week-of-sunday-december-13-2026/"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "8:00 PM - 10:00 PM",
+  "title": "Freaky Ass Bingo",
+  "venue": "Upstage Comedy Lounge",
+  "address": "4441 Walzem Rd",
+  "city": "San Antonio",
+  "cat": "Game Nights",
+  "price": "See event page",
+  "desc": "Uncensored adult bingo party: cards included, mini games, naughty prizes and drink specials. 18+, doors 7:30 PM.",
+  "url": "https://www.eventbrite.com/e/freaky-ass-bingo-at-upstage-comedy-lounge-tickets-2005728992409"
  },
  {
   "date": "2026-12-16",
@@ -164,19 +152,31 @@
   "city": "San Antonio",
   "cat": "Nightlife",
   "price": "$35 bottle and board",
-  "desc": "Weekly Wednesday wine night with smooth R&B curated by D Krisp.",
+  "desc": "Weekly Wednesday wine night with smooth R&B curated by D Krisp. Weekly night, check before you go.",
   "url": ""
  },
  {
   "date": "2026-12-17",
+  "time": "11:00 AM - 12:00 PM",
+  "title": "Advent Devotion",
+  "venue": "Second Baptist Church",
+  "address": "3310 E Commerce St",
+  "city": "San Antonio",
+  "cat": "Church",
+  "price": "See event page",
+  "desc": "Midday Advent devotion at Second Baptist.",
+  "url": "https://secondbaptistsat.org/events/"
+ },
+ {
+  "date": "2026-12-17",
   "time": "2:00 PM - 4:00 PM",
-  "title": "Royal Tea Party at Kai-Simone Winery",
+  "title": "Silver Citizen (65 & up) Royal Tea Party at Kai-Simone Winery",
   "venue": "Kai-Simone Winery",
   "address": "7590 Old Spring Branch Rd",
   "city": "Spring Branch",
   "cat": "Food Festivals",
   "price": "$59.75",
-  "desc": "Tea party for ages 65 and up at the Black-owned winery: fine teas and gourmet bites.",
+  "desc": "Tea party for ages 65 and up at the Black-owned winery: fine teas and gourmet bites. Doors 1:45 PM, free parking.",
   "url": "https://kaisimonewinery.com/events"
  },
  {
@@ -188,7 +188,7 @@
   "city": "San Antonio",
   "cat": "Wellness",
   "price": "Free",
-  "desc": "A soft space for women to slow down, color, journal, connect and reset.",
+  "desc": "A soft space for women to slow down, color, journal, connect and reset. Weekly night, check before you go.",
   "url": ""
  },
  {
@@ -200,7 +200,7 @@
   "city": "San Antonio",
   "cat": "Live Music",
   "price": "See event page",
-  "desc": "Thursday neo-soul, poetry, R&B and hip-hop night with Chef Drea's Hot Plates.",
+  "desc": "Thursday neo-soul, poetry, R&B and hip-hop night with Chef Drea's Hot Plates. Weekly night, check before you go.",
   "url": ""
  },
  {
@@ -217,15 +217,27 @@
  },
  {
   "date": "2026-12-18",
-  "time": "7:00 PM - 9:00 PM",
+  "time": "7:00 PM & 9:30 PM",
   "title": "Michael Blackson",
   "venue": "Laugh Out Loud San Antonio",
   "address": "618 NW Loop 410",
   "city": "San Antonio",
   "cat": "Comedy",
   "price": "See event page",
-  "desc": "Stand-up by Michael Blackson, the African King of Comedy.",
-  "url": "https://blacksinsanantonio.com/events"
+  "desc": "Stand-up by Michael Blackson, the African King of Comedy. Two shows.",
+  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "8:00 PM - 2:00 AM",
+  "title": "Friday After Next: Christmas Pub Crawl",
+  "venue": "Alchemy Cocktail Lounge & Hookah (check-in)",
+  "address": "829 N New Braunfels Ave",
+  "city": "San Antonio",
+  "cat": "Nightlife",
+  "price": "$15 early bird / $25 GA / $40 VIP",
+  "desc": "East Side Christmas pub crawl inspired by the cult-classic comedy: DJs, holiday drinks, food and vendors along N. New Braunfels Ave, with a midnight laundromat after-party at Nora Washateria. 21+.",
+  "url": "https://www.eventbrite.com/e/friday-after-next-christmas-pub-crawl-the-block-is-about-to-act-up-tickets-2004964309221"
  },
  {
   "date": "2026-12-18",
@@ -301,6 +313,18 @@
  },
  {
   "date": "2026-12-19",
+  "time": "7:00 PM & 9:30 PM",
+  "title": "Michael Blackson",
+  "venue": "Laugh Out Loud San Antonio",
+  "address": "618 NW Loop 410",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "See event page",
+  "desc": "Stand-up by Michael Blackson, the African King of Comedy. Two shows.",
+  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
+ },
+ {
+  "date": "2026-12-19",
   "time": "8:00 PM - 10:00 PM",
   "title": "Isaiah Cosey & The Sound Mind",
   "venue": "Little Carver Civic Center",
@@ -337,6 +361,18 @@
  },
  {
   "date": "2026-12-20",
+  "time": "5:00 PM",
+  "title": "2026 Candlelight Service",
+  "venue": "Antioch Missionary Baptist Church",
+  "address": "1001 N Walters St",
+  "city": "San Antonio",
+  "cat": "Church",
+  "price": "See event page",
+  "desc": "Advent candlelight service led by Senior Pastor Kemp, with Reverend Jeffrey Conway III presenting the homily.",
+  "url": "https://antiochsat.org/antioch-events-announcements-week-of-sunday-december-13-2026/"
+ },
+ {
+  "date": "2026-12-20",
   "time": "7:00 PM - 10:00 PM",
   "title": "Jazz'N Motions",
   "venue": "Triple Double Lounge",
@@ -346,6 +382,18 @@
   "price": "See event page",
   "desc": "Grown and mature jazz blending soulful R&B, classic jazz and old-school vibes.",
   "url": "https://www.tripledoubleloungeandvenue.com/event-details/jazzn-motions-2026-12-20-19-00"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "7:30 PM",
+  "title": "Blind Boys of Alabama & Asleep at the Wheel: Go Tell It On The Mountain",
+  "venue": "H-E-B Performance Hall, Tobin Center",
+  "address": "100 Auditorium Circle",
+  "city": "San Antonio",
+  "cat": "Live Music",
+  "price": "See event page",
+  "desc": "Gospel legends the Blind Boys of Alabama join Asleep at the Wheel for a Lone Star holiday celebration.",
+  "url": "https://www.tobincenter.org/tobin-center-presents-0"
  },
  {
   "date": "2026-12-21",
@@ -385,15 +433,15 @@
  },
  {
   "date": "2026-12-24",
-  "time": "8:00 PM",
-  "title": "Ugly Sweater Karaoke",
-  "venue": "Qulturé Vibe Dining",
-  "address": "700 E Sonterra Blvd Ste 318",
+  "time": "11:00 AM - 12:00 PM",
+  "title": "Advent Devotion",
+  "venue": "Second Baptist Church",
+  "address": "3310 E Commerce St",
   "city": "San Antonio",
-  "cat": "Nightlife",
+  "cat": "Church",
   "price": "See event page",
-  "desc": "Christmas Eve ugly sweater karaoke. Best-dressed crew wins a free bottle.",
-  "url": ""
+  "desc": "Christmas Eve midday Advent devotion at Second Baptist.",
+  "url": "https://secondbaptistsat.org/events/"
  },
  {
   "date": "2026-12-24",
@@ -408,6 +456,18 @@
   "url": "https://do210.com/events/2026/12/24/alvin-perry-s-christmas-in-the-ghetto-tickets"
  },
  {
+  "date": "2026-12-24",
+  "time": "8:00 PM",
+  "title": "Ugly Sweater Karaoke",
+  "venue": "Qulturé Vibe Dining",
+  "address": "700 E Sonterra Blvd Ste 318",
+  "city": "San Antonio",
+  "cat": "Nightlife",
+  "price": "See event page",
+  "desc": "Christmas Eve ugly sweater karaoke. Best-dressed crew wins a free bottle.",
+  "url": ""
+ },
+ {
   "date": "2026-12-25",
   "time": "8:00 PM - 12:00 AM",
   "title": "No Skip Fridays: Christmas Night",
@@ -418,6 +478,18 @@
   "price": "See event page",
   "desc": "Christmas night grown-folks Friday: Southern soul, blues and 80s/90s R&B.",
   "url": "https://www.tripledoubleloungeandvenue.com/event-details/no-skip-fridays-2026-12-25-20-00"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "6:00 PM - 9:00 PM",
+  "title": "Soul Sessions at Krause's Cafe",
+  "venue": "Krause's Cafe",
+  "address": "148 S Castell Ave",
+  "city": "New Braunfels",
+  "cat": "Live Music",
+  "price": "Free",
+  "desc": "Central Texas R&B, soul and funk musicians, all ages.",
+  "url": "https://www.austinmonthly.com/events/soul-sessions-at-krauses-cafe/"
  },
  {
   "date": "2026-12-27",
@@ -481,6 +553,30 @@
  },
  {
   "date": "2026-12-31",
+  "time": "7:00 PM - 1:00 AM",
+  "title": "The Strong Group Association 26th Annual New Year's Eve Party",
+  "venue": "Marriott San Antonio Airport",
+  "address": "77 NE Loop 410",
+  "city": "San Antonio",
+  "cat": "Nightlife",
+  "price": "$80 GA / $95 VIP",
+  "desc": "Live R&B and jazz by Jeffery Smith and The Band, DJ K9 with old school, blues, zydeco and swing, free hors d'oeuvres 8 to 9 PM, party favors, cash bar and a champagne toast. Dress to impress, adults only.",
+  "url": "https://allevents.in/san-antonio/the-strong-group-association-26th-annual-new-years-eve-party/100001984704602894"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "9:00 PM - 1:00 AM",
+  "title": "New Year's Eve at Upstage Comedy Lounge",
+  "venue": "Upstage Comedy Lounge",
+  "address": "4441 Walzem Rd",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "$20 GA / 2 for $35",
+  "desc": "Live DJ, music, games and comedy, food and a full bar, with a free champagne toast at midnight. 21+.",
+  "url": "https://www.eventbrite.com/e/new-years-eve-at-upstage-comedy-lounge-tickets-2005731986364"
+ },
+ {
+  "date": "2026-12-31",
   "time": "9:00 PM",
   "title": "Watch Night Service",
   "venue": "Greater New Genesis Christian Center",
@@ -493,6 +589,18 @@
  },
  {
   "date": "2026-12-31",
+  "time": "10:00 PM",
+  "title": "Watch Night Service",
+  "venue": "Antioch Missionary Baptist Church",
+  "address": "1001 N Walters St",
+  "city": "San Antonio",
+  "cat": "Church",
+  "price": "See event page",
+  "desc": "Led by Reverend Jessica Kemp, looking back on 2026 and ahead to 2027.",
+  "url": "https://antiochsat.org/antioch-events-announcements-week-of-sunday-december-13-2026/"
+ },
+ {
+  "date": "2026-12-31",
   "time": "See event page",
   "title": "New Year's Eve at Qulturé",
   "venue": "Qulturé Vibe Dining",
@@ -500,7 +608,7 @@
   "city": "San Antonio",
   "cat": "Nightlife",
   "price": "See event page",
-  "desc": "Bring in 2027 with DJ Uche and KiiKii Starr. Happy hour 3 to 8 PM, kitchen until 1 AM.",
+  "desc": "Bring in 2027 with DJ Uche and KiiKii Starr. Happy hour 3 to 8 PM, kitchen until 1 AM, $6 lamb chops, $6 lemon drops and $200 bottle specials.",
   "url": "https://www.sanantoniomeal.com/101559069356224/Qultur%C3%A8"
  },
  {
@@ -548,7 +656,7 @@
   "city": "San Antonio",
   "cat": "Nightlife",
   "price": "$35 bottle and board",
-  "desc": "Weekly Wednesday wine night with smooth R&B curated by D Krisp.",
+  "desc": "Weekly Wednesday wine night with smooth R&B curated by D Krisp. Weekly night, check before you go.",
   "url": ""
  },
  {
@@ -562,6 +670,18 @@
   "price": "Free",
   "desc": "Nigerian artist Tunde Odunlade's large-scale beaded batik tapestries, with Tim Lister.",
   "url": "https://thecarver.org/event/"
+ },
+ {
+  "date": "2027-01-07",
+  "time": "8:00 PM - 10:30 PM",
+  "title": "R&B Bingo at 6IXTY WINGS – Alamo Ranch",
+  "venue": "6IXTY WINGS – Alamo Ranch",
+  "address": "12030 Culebra Rd",
+  "city": "San Antonio",
+  "cat": "Game Nights",
+  "price": "$10 early bird / $15 regular",
+  "desc": "Upstage Presents R&B bingo: song titles instead of numbers, a live DJ, host and mini games. 18+.",
+  "url": "https://www.eventbrite.com/e/rb-bingo-at-6ixty-wings-alamo-ranch-tickets-2005731993385"
  },
  {
   "date": "2027-01-07",
@@ -601,15 +721,15 @@
  },
  {
   "date": "2027-01-08",
-  "time": "7:00 PM",
+  "time": "7:00 PM & 9:30 PM",
   "title": "Tony Rock",
   "venue": "Laugh Out Loud San Antonio",
   "address": "618 NW Loop 410",
   "city": "San Antonio",
   "cat": "Comedy",
   "price": "See event page",
-  "desc": "Stand-up comedy by Tony Rock.",
-  "url": "https://blacksinsanantonio.com/events"
+  "desc": "Stand-up comedy by Tony Rock. Two shows.",
+  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
  },
  {
   "date": "2027-01-08",
@@ -636,6 +756,30 @@
   "url": "https://www.sa.gov/Directory/Initiatives/MLK/Events/March"
  },
  {
+  "date": "2027-01-09",
+  "time": "5:30 PM - 7:00 PM",
+  "title": "VIP Date Night Experience",
+  "venue": "Upstage Comedy Lounge",
+  "address": "4441 Walzem Rd",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "$99 per couple",
+  "desc": "Red carpet, live music, upscale bites and desserts, a VIP comedy show and a couples' gift bag. Only 40 couples, doors 5 PM.",
+  "url": "https://www.eventbrite.com/e/vip-date-night-experience-at-upstage-comedy-lounge-tickets-2004686699884"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "7:00 PM & 9:30 PM",
+  "title": "Tony Rock",
+  "venue": "Laugh Out Loud San Antonio",
+  "address": "618 NW Loop 410",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "See event page",
+  "desc": "Stand-up comedy by Tony Rock. Two shows.",
+  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
+ },
+ {
   "date": "2027-01-10",
   "time": "7:00 PM - 8:30 PM",
   "title": "The Quilt: Live in Concert",
@@ -646,5 +790,17 @@
   "price": "Free",
   "desc": "Celebrating the rich legacy of African American music. Part of DreamWeek.",
   "url": "https://thecarver.org/event/"
+ },
+ {
+  "date": "2027-01-10",
+  "time": "7:00 PM",
+  "title": "Tony Rock",
+  "venue": "Laugh Out Loud San Antonio",
+  "address": "618 NW Loop 410",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "See event page",
+  "desc": "Stand-up comedy by Tony Rock.",
+  "url": "https://www.tickets.com/venues/laugh-out-loud-comedy-club/41AF"
  }
 ]
