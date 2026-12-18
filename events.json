@@ -115,9 +115,10 @@
     "address": "901 N. Alamo St.",
     "city": "San Antonio",
     "cat": "Nightlife",
-    "price": "See event page",
+    "price": "Call Julian",
     "desc": "5th annual mixer with music, vibes and drinks, plus raffles and fundraising for a good cause. Contact Julian \"Dallas\": 210-749-0165.",
-    "url": ""
+    "url": "tel:+12107490165",
+    "cta": "Call Julian"
   },
   {
     "date": "2026-12-19",
