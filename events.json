@@ -1,65 +1,5 @@
 [
  {
-  "date": "2026-12-24",
-  "time": "11:00 AM - 12:00 PM",
-  "title": "Advent Devotion",
-  "venue": "Second Baptist Church",
-  "address": "3310 E Commerce St",
-  "city": "San Antonio",
-  "cat": "Church",
-  "price": "See event page",
-  "desc": "Christmas Eve midday Advent devotion at Second Baptist.",
-  "url": "https://secondbaptistsat.org/events/"
- },
- {
-  "date": "2026-12-24",
-  "time": "8:00 PM",
-  "title": "Alvin Perry's Christmas in the Ghetto",
-  "venue": "Upstage Comedy Lounge",
-  "address": "4441 Walzem Rd",
-  "city": "San Antonio",
-  "cat": "Comedy",
-  "price": "$15-$25 (18+)",
-  "desc": "A holiday comedy experience, Christmas Eve showtime.",
-  "url": "https://do210.com/events/2026/12/24/alvin-perry-s-christmas-in-the-ghetto-tickets"
- },
- {
-  "date": "2026-12-24",
-  "time": "8:00 PM",
-  "title": "Ugly Sweater Karaoke",
-  "venue": "Qulturé Vibe Dining",
-  "address": "700 E Sonterra Blvd Ste 318",
-  "city": "San Antonio",
-  "cat": "Nightlife",
-  "price": "See event page",
-  "desc": "Christmas Eve ugly sweater karaoke. Best-dressed crew wins a free bottle.",
-  "url": ""
- },
- {
-  "date": "2026-12-25",
-  "time": "8:00 PM - 12:00 AM",
-  "title": "No Skip Fridays: Christmas Night",
-  "venue": "Triple Double Lounge",
-  "address": "310 Kitty Hawk Rd",
-  "city": "Universal City",
-  "cat": "Live Music",
-  "price": "See event page",
-  "desc": "Christmas night grown-folks Friday: Southern soul, blues and 80s/90s R&B.",
-  "url": "https://www.tripledoubleloungeandvenue.com/event-details/no-skip-fridays-2026-12-25-20-00"
- },
- {
-  "date": "2026-12-26",
-  "time": "6:00 PM - 9:00 PM",
-  "title": "Soul Sessions at Krause's Cafe",
-  "venue": "Krause's Cafe",
-  "address": "148 S Castell Ave",
-  "city": "New Braunfels",
-  "cat": "Live Music",
-  "price": "Free",
-  "desc": "Central Texas R&B, soul and funk musicians, all ages.",
-  "url": "https://www.austinmonthly.com/events/soul-sessions-at-krauses-cafe/"
- },
- {
   "date": "2026-12-27",
   "time": "6:00 PM",
   "title": "True Light 4th Sunday Praise & Worship",
@@ -70,6 +10,30 @@
   "price": "Free",
   "desc": "Guest Pastor Michael Brown, Anointed Hands Community Dance Ministry. Everyone welcome.",
   "url": ""
+ },
+ {
+  "date": "2026-12-27",
+  "time": "7:00 PM - 8:30 PM",
+  "title": "Verse & Vibes: Live R&B and Feature Poets Showcase",
+  "venue": "Upstage Comedy Lounge",
+  "address": "4441 Walzem Rd",
+  "city": "San Antonio",
+  "cat": "Live Music",
+  "price": "$17.85-$28.52",
+  "desc": "Live R&B plus featured spoken-word poets. Doors 6 PM, all ages, full bar and kitchen.",
+  "url": "https://www.eventbrite.com/e/verse-vibes-live-rb-and-feature-poets-showcase-at-upstage-comedy-lounge-tickets-2007538277028"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "8:00 AM - 4:30 PM",
+  "title": "Dominique Jordan: Souled Out",
+  "venue": "The Carver Gallery, Carver Community Cultural Center",
+  "address": "226 N Hackberry",
+  "city": "San Antonio",
+  "cat": "Arts",
+  "price": "Free",
+  "desc": "Solo exhibition exploring the depth and resilience of the African American soul. On view through Jan 1, Monday to Friday.",
+  "url": "https://thecarver.org/gallery/"
  },
  {
   "date": "2026-12-29",
@@ -106,6 +70,18 @@
   "price": "See event page",
   "desc": "R&B legends live in San Antonio.",
   "url": "https://blacksinsanantonio.com/events"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "8:00 PM - 10:00 PM",
+  "title": "R&B Bingo: New Year's Eve Eve",
+  "venue": "Upstage Comedy Lounge",
+  "address": "4441 Walzem Rd",
+  "city": "San Antonio",
+  "cat": "Game Nights",
+  "price": "$10 / 2 for $15",
+  "desc": "R&B bingo with a live DJ, prizes, mini games and drink specials. Doors 7:30 PM, 18+.",
+  "url": "https://www.eventbrite.com/e/rb-bingo-new-years-eve-eve-at-upstage-comedy-lounge-tickets-2007655728328"
  },
  {
   "date": "2026-12-30",
@@ -204,6 +180,18 @@
   "url": "https://www.tripledoubleloungeandvenue.com/event-details/first-fridays-the-reunion-2027-01-01-19-00"
  },
  {
+  "date": "2027-01-01",
+  "time": "7:30 PM - 9:00 PM",
+  "title": "New Year, Same Problems Comedy Show",
+  "venue": "Upstage Comedy Lounge",
+  "address": "4441 Walzem Rd",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "$10 / 2 for $15",
+  "desc": "All-star San Antonio stand-up lineup to start 2027. Doors 7 PM, 18+.",
+  "url": "https://www.eventbrite.com/e/new-year-same-problems-comedy-show-at-upstage-comedy-lounge-tickets-2007660010135"
+ },
+ {
   "date": "2027-01-02",
   "time": "7:00 PM",
   "title": "AKA Umoja Kwanzaa Dinner & Dance",
@@ -226,6 +214,18 @@
   "price": "See event page",
   "desc": "Grown and mature jazz blending soulful R&B, classic jazz and old-school vibes.",
   "url": "https://www.tripledoubleloungeandvenue.com/event-details/jazzn-motions-2027-01-03-19-00"
+ },
+ {
+  "date": "2027-01-03",
+  "time": "7:00 PM - 9:00 PM",
+  "title": "Murder at the Mic: New Year's Resolution",
+  "venue": "Upstage Comedy Lounge",
+  "address": "4441 Walzem Rd",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "$10 / 2 for $15",
+  "desc": "Murder-mystery stand-up: the audience gets a detective card and votes on the culprit. Doors 6:30 PM, 18+.",
+  "url": "https://www.eventbrite.com/e/murder-at-the-mic-new-years-resolution-at-upstage-comedy-lounge-tickets-2007660303011"
  },
  {
   "date": "2027-01-05",
@@ -386,6 +386,18 @@
  {
   "date": "2027-01-10",
   "time": "7:00 PM - 8:30 PM",
+  "title": "Jazz & Jokes",
+  "venue": "Upstage Comedy Lounge",
+  "address": "4441 Walzem Rd",
+  "city": "San Antonio",
+  "cat": "Live Music",
+  "price": "$10 / 2 for $15",
+  "desc": "Live jazz by vocalist Sonya Moon and trumpeter Olaf Henderson, plus touring stand-ups. Doors 6:30 PM, 18+.",
+  "url": "https://www.eventbrite.com/e/jazz-jokes-at-upstage-comedy-lounge-tickets-2007735141856"
+ },
+ {
+  "date": "2027-01-10",
+  "time": "7:00 PM - 8:30 PM",
   "title": "The Quilt: Live in Concert",
   "venue": "Jo Long Theatre at The Carver",
   "address": "226 N Hackberry",
@@ -480,6 +492,30 @@
   "url": "https://dreamweek.org/event/we-listen-and-we/"
  },
  {
+  "date": "2027-01-15",
+  "time": "7:00 PM",
+  "title": "Baptist Ministers' Union MLK Worship Service",
+  "venue": "Antioch Missionary Baptist Church",
+  "address": "1001 N Walters St",
+  "city": "San Antonio",
+  "cat": "Church",
+  "price": "Free",
+  "desc": "Congregations from across the city open the City's MLK commemorative weekend.",
+  "url": "https://dreamweek.org/event/baptist-ministers-union-mlk-worship-service/"
+ },
+ {
+  "date": "2027-01-15",
+  "time": "7:00 PM - 9:00 PM",
+  "title": "Roots & Reflections: Opening Reception",
+  "venue": "Aiden San Antonio Riverwalk",
+  "address": "1103 E Commerce St",
+  "city": "San Antonio",
+  "cat": "Arts",
+  "price": "Free",
+  "desc": "Luminaria group exhibition celebrating San Antonio Black artists. On view through Mar 12.",
+  "url": "https://dreamweek.org/event/roots-reflections/"
+ },
+ {
   "date": "2027-01-16",
   "time": "10:00 AM - 12:00 PM",
   "title": "Revelations in Brotherhood: Uncovering the Past to Empower the Future",
@@ -514,6 +550,42 @@
   "price": "Free, RSVP required",
   "desc": "Information session to form a San Antonio branch of ASALH, the Association for the Study of African American Life and History founded by Dr. Carter G. Woodson.",
   "url": "https://dreamweek.org/event/growing-the-tree/"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "11:00 AM - 2:00 PM",
+  "title": "MLK Youth Empowerment Summit",
+  "venue": "MLK Park and Eastside Boys & Girls Club",
+  "address": "3503 Martin Luther King Dr",
+  "city": "San Antonio",
+  "cat": "Family",
+  "price": "Free",
+  "desc": "Youth-led summit with breakout sessions, art, food and a keynote.",
+  "url": "https://dreamweek.org/event/mlk-youth-empowerment-summit/"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "4:00 PM - 7:00 PM",
+  "title": "The Party We Were Promised Vinyl Party",
+  "venue": "Volta",
+  "address": "1522 E Grayson St",
+  "city": "San Antonio",
+  "cat": "Nightlife",
+  "price": "$10.08",
+  "desc": "All-vinyl day party with Provenance and DJ Cleo, billed as the 106 & Park party come to life. 21+.",
+  "url": "https://www.eventbrite.com/e/the-party-we-were-promised-vinyl-party-tickets-2006005723118"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "6:00 PM - 11:00 PM",
+  "title": "SANCSC Dr. Martin Luther King, Jr. 30th Commemoration Banquet",
+  "venue": "InterContinental San Antonio Riverwalk",
+  "address": "111 E Pecan St",
+  "city": "San Antonio",
+  "cat": "Community",
+  "price": "See event page",
+  "desc": "San Antonio Northwest Civic & Social Club's 30th MLK banquet, part of the City MLK Commission commemorative events.",
+  "url": "https://dreamweek.org/event/sancsc-dr-martin-luther-king-jr-30th-commemoration-banquet/"
  },
  {
   "date": "2027-01-16",
@@ -576,6 +648,66 @@
   "url": "https://dreamweek.org/event/menopause-and-mimosa-brunch/"
  },
  {
+  "date": "2027-01-17",
+  "time": "2:00 PM",
+  "title": "MLK Wreath-Laying Ceremony",
+  "venue": "Martin Luther King Jr. Plaza",
+  "address": "N New Braunfels Ave & E Houston St",
+  "city": "San Antonio",
+  "cat": "Community",
+  "price": "Free",
+  "desc": "Wreaths laid at the Dr. King statue. Outdoors.",
+  "url": "https://dreamweek.org/event/mlk-wreath-laying-ceremony/"
+ },
+ {
+  "date": "2027-01-17",
+  "time": "5:00 PM",
+  "title": "MLK Citywide Interfaith Worship Service",
+  "venue": "New Creation Christian Fellowship",
+  "address": "8700 Fourwinds Dr",
+  "city": "Windcrest",
+  "cat": "Church",
+  "price": "Free",
+  "desc": "The MLK Commission's annual citywide interfaith service.",
+  "url": "https://dreamweek.org/event/mlk-citywide-interfaith-worship-service/"
+ },
+ {
+  "date": "2027-01-17",
+  "time": "7:00 PM",
+  "title": "Club X/S Da Reunion: Way Back When",
+  "venue": "3|OAK",
+  "address": "517 Live Oak St",
+  "city": "San Antonio",
+  "cat": "Nightlife",
+  "price": "See event page",
+  "desc": "MLK-weekend old-school reunion party presented by Star Promotions.",
+  "url": "https://karpo.ai/explore/experience/club-x-s-da-reunion-c1i96o"
+ },
+ {
+  "date": "2027-01-18",
+  "time": "7:00 AM",
+  "title": "MLK Day Veterans Breakfast",
+  "venue": "American Legion Fred Brock Post #828",
+  "address": "3415 Martin Luther King Dr",
+  "city": "San Antonio",
+  "cat": "Community",
+  "price": "See event page",
+  "desc": "Breakfast for veterans and community members with limited mobility, on the march route.",
+  "url": "https://dreamweek.org/event/mlk-day-veterans-breakfast/"
+ },
+ {
+  "date": "2027-01-18",
+  "time": "8:00 AM",
+  "title": "MLK Pre-March Worship Service",
+  "venue": "Greater Faith Institutional Church",
+  "address": "3514 Martin Luther King Dr",
+  "city": "San Antonio",
+  "cat": "Church",
+  "price": "Free",
+  "desc": "Worship for marchers before the 10 AM march step-off.",
+  "url": "https://dreamweek.org/event/mlk-pre-march-worship-service/"
+ },
+ {
   "date": "2027-01-18",
   "time": "10:00 AM - 2:00 PM",
   "title": "40th Annual Dr. Martin Luther King Jr. March and Celebration",
@@ -598,6 +730,186 @@
   "price": "Free",
   "desc": "Panel on leaving corporate America for entrepreneurship, co-hosted by the Alamo City Black Chamber of Commerce. DreamWeek.",
   "url": "https://dreamweek.org/event/fired-to-fire/"
+ },
+ {
+  "date": "2027-01-20",
+  "time": "6:00 PM - 9:00 PM",
+  "title": "We Are the Dream: Documentary Film Premiere",
+  "venue": "Carver Community Cultural Center",
+  "address": "226 N Hackberry",
+  "city": "San Antonio",
+  "cat": "Arts",
+  "price": "Free",
+  "desc": "Premiere of the documentary on the origins and legacy of San Antonio's MLK March.",
+  "url": "https://dreamweek.org/event/we-are-the-dream/"
+ },
+ {
+  "date": "2027-01-21",
+  "time": "7:30 PM",
+  "title": "Trinity University MLK Commemorative Lecture",
+  "venue": "Margarite B. Parker Chapel, Trinity University",
+  "address": "1 Trinity Place",
+  "city": "San Antonio",
+  "cat": "Community",
+  "price": "Free",
+  "desc": "Annual MLK commemorative lecture. Speaker to be announced.",
+  "url": "https://dreamweek.org/event/trinity-university-mlk-commemorative-lecture/"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "7:00 PM & 9:30 PM",
+  "title": "Bruce Bruce",
+  "venue": "Laugh Out Loud San Antonio",
+  "address": "618 NW Loop 410",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "See event page",
+  "desc": "Bruce Bruce brings his new-material stand-up run to San Antonio. Two shows.",
+  "url": "https://www.ticketmaster.com/laugh-out-loud-comedy-club-billets-san-antonio/venue/336518?page=1"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "7:00 PM - 9:00 PM",
+  "title": "Sankofa Institute Christian Unity Service",
+  "venue": "Immaculate Conception Chapel, Oblate School of Theology",
+  "address": "285 Oblate Dr",
+  "city": "San Antonio",
+  "cat": "Church",
+  "price": "Free",
+  "desc": "Ecumenical praise and worship honoring Dr. King, from the Sankofa Institute for African American Pastoral Leadership.",
+  "url": "https://dreamweek.org/schedule/"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "8:00 PM",
+  "title": "Connections: An Evening of Legacy with Lalah Hathaway",
+  "venue": "Charline McCombs Empire Theatre",
+  "address": "226 N St. Mary's St",
+  "city": "San Antonio",
+  "cat": "Live Music",
+  "price": "$140-$215",
+  "desc": "Benefit concert launching SAAACAM's 10th Anniversary Celebration. A DreamWeek featured event.",
+  "url": "https://us.atgtickets.com/events/an-evening-of-legacy-with-lalah-hathaway/empire-theatre/"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "9:00 AM",
+  "title": "2027 Alamo City Black Chamber Black Business Summit",
+  "venue": "VelocityTX",
+  "address": "1305 E Houston St",
+  "city": "San Antonio",
+  "cat": "Networking",
+  "price": "Free",
+  "desc": "Black Chamber and African American Leadership Institute summit: business development resources and financial literacy for small businesses.",
+  "url": "https://dreamweek.org/schedule/"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "10:00 AM - 12:00 PM",
+  "title": "The Power of Spoken Words: Have They Produced Life or Death?",
+  "venue": "Second Baptist Church",
+  "address": "3310 E Commerce St",
+  "city": "San Antonio",
+  "cat": "Church",
+  "price": "Free",
+  "desc": "Art of Healing Ministry interactive session, with food and door prizes.",
+  "url": "https://dreamweek.org/event/power-of-spoken-words/"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "12:00 PM - 6:00 PM",
+  "title": "ManCave San Antonio MLK Community Festival",
+  "venue": "The Avenue and adjacent lot",
+  "address": "734 N New Braunfels Ave",
+  "city": "San Antonio",
+  "cat": "Community",
+  "price": "See event page",
+  "desc": "Eastside festival closing out the City's MLK commemorative calendar.",
+  "url": "https://dreamweek.org/event/mancave-san-antonio-mlk-community-festival/"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "7:00 PM & 9:30 PM",
+  "title": "Bruce Bruce",
+  "venue": "Laugh Out Loud San Antonio",
+  "address": "618 NW Loop 410",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "See event page",
+  "desc": "Bruce Bruce brings his new-material stand-up run to San Antonio. Two shows.",
+  "url": "https://www.ticketmaster.com/laugh-out-loud-comedy-club-billets-san-antonio/venue/336518?page=1"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "7:00 PM",
+  "title": "Project Pat",
+  "venue": "Randy's Ballroom",
+  "address": "1534 Bandera Rd",
+  "city": "San Antonio",
+  "cat": "Live Music",
+  "price": "From $35",
+  "desc": "Memphis Southern hip-hop with Southside Hoodlum, ZBM Legacy and Lil Lucky. Doors 6 PM.",
+  "url": "https://randys210.com/events/project-pat"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "7:00 PM - 9:00 PM",
+  "title": "Room 6",
+  "venue": "Little Carver Civic Center",
+  "address": "226 N Hackberry",
+  "city": "San Antonio",
+  "cat": "Nightlife",
+  "price": "$100",
+  "desc": "Live music, cocktails, bites and dancing celebrating and supporting the Carver.",
+  "url": "https://dreamweek.org/event/room-6/"
+ },
+ {
+  "date": "2027-01-24",
+  "time": "2:00 PM",
+  "title": "Financial Literacy Summit",
+  "venue": "Carver Community Cultural Center",
+  "address": "226 N Hackberry",
+  "city": "San Antonio",
+  "cat": "Networking",
+  "price": "Free",
+  "desc": "EmpowerHub's Money Habits, Family Legacies summit: games and generational-wealth conversations, all ages.",
+  "url": "https://dreamweek.org/schedule/"
+ },
+ {
+  "date": "2027-01-24",
+  "time": "2:00 PM - 4:00 PM",
+  "title": "The Wealth and Wisdom Summit",
+  "venue": "Cross Roads Church",
+  "address": "8102 Midcrown Dr",
+  "city": "San Antonio",
+  "cat": "Networking",
+  "price": "Free",
+  "desc": "River City Top Ladies of Distinction financial empowerment summit.",
+  "url": "https://dreamweek.org/event/wealth-and-wisdom-summit/"
+ },
+ {
+  "date": "2027-01-24",
+  "time": "7:00 PM",
+  "title": "Bruce Bruce",
+  "venue": "Laugh Out Loud San Antonio",
+  "address": "618 NW Loop 410",
+  "city": "San Antonio",
+  "cat": "Comedy",
+  "price": "See event page",
+  "desc": "Bruce Bruce brings his new-material stand-up run to San Antonio.",
+  "url": "https://www.ticketmaster.com/laugh-out-loud-comedy-club-billets-san-antonio/venue/336518?page=1"
+ },
+ {
+  "date": "2027-01-26",
+  "time": "6:00 PM - 7:30 PM",
+  "title": "Empowered to Rise: Lone Star Women's Alliance Vision & Welcome",
+  "venue": "Schaefer Branch Library",
+  "address": "6322 US Hwy 87 East",
+  "city": "San Antonio",
+  "cat": "Networking",
+  "price": "Free, RSVP required",
+  "desc": "DreamWeek women's empowerment kickoff on San Antonio's east side.",
+  "url": "https://dreamweek.org/event/empowered-to-rise/"
  },
  {
   "date": "2027-02-27",
