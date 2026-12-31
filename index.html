@@ -120,6 +120,7 @@ h2{font-family:"Playfair Display",serif;font-weight:600;font-size:2.05rem;color:
 .nye-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .nye-actions a{display:inline-block;border:1px solid #b45309;color:#8a421e;border-radius:999px;padding:9px 16px;text-decoration:none;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .nye-foot{color:#e8d5b5;font-weight:700;margin:18px 0 0}
+.nye-list summary{cursor:pointer;list-style:none}.nye-list summary::-webkit-details-marker{display:none}.nye-tap{display:inline-block;margin-top:4px;color:#fff6e6;border:1px solid #b08a4a;border-radius:999px;padding:8px 16px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nye-list details[open] .nye-tap{display:none}.nye-body{margin-top:20px}
 @media(max-width:430px){.nye-list h2{font-size:2rem}.nye-card h3{font-size:1.3rem}}
 /* Picks rail */
 .picks{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
@@ -311,9 +312,14 @@ header.rooftop-hero .stat span{color:#a34a24;text-align:center}
 
 
 <section class="nye-list" id="new-years-eve" aria-label="New Year's Eve exclusive list">
+<details>
+<summary aria-label="Tap to open the New Year's Eve list">
 <div class="nye-top"><span>For the Culture SA</span><span>Exclusive list</span></div>
 <h2>New Year&rsquo;s Eve</h2>
 <p class="nye-sub">Thursday, Dec 31, 2026 &middot; San Antonio</p>
+<span class="nye-tap">Tap to open &middot; 7 places</span>
+</summary>
+<div class="nye-body">
 <article class="nye-card"><div class="nye-k">Free &amp; Outside</div><h3>Celebrate SA</h3><p>6pm&ndash;midnight &middot; Hemisfair / La Villita &middot; Free, all ages<br>Kids Countdown 6&ndash;8pm &middot; Fireworks midnight &middot; Parking $20&ndash;$30</p><div class="nye-actions"><a href="https://www.google.com/maps/search/?api=1&query=Hemisfair%20La%20Villita%20San%20Antonio%20TX" target="_blank" rel="noopener">Directions</a></div></article>
 <article class="nye-card"><div class="nye-k">Black &amp; Gold &middot; No Cover</div><h3>The Scene &mdash; 1-Year Anniversary</h3><p>9pm&ndash;2am &middot; 4435 Rittiman Rd &middot; Free, free parking<br>Danielle Hamilton live &middot; Midnight toast &middot; 21+ after 10pm</p><div class="nye-actions"><a href="https://www.google.com/maps/search/?api=1&query=4435%20Rittiman%20Rd%20San%20Antonio%20TX" target="_blank" rel="noopener">Directions</a><a href="https://thescenesatx.com/new-years/" target="_blank" rel="noopener">Event page</a></div></article>
 <article class="nye-card"><div class="nye-k">Dance Floor &amp; Fireworks</div><h3>Rock the Clock ft. Rhythm &amp; Beats</h3><p>8pm&ndash;1am &middot; The Rock at La Cantera, 1 Spurs Way<br>From $29.99 &middot; DJ Magic + DJs &middot; Midnight fireworks</p><div class="nye-actions"><a href="https://www.google.com/maps/search/?api=1&query=1%20Spurs%20Way%20San%20Antonio%20TX" target="_blank" rel="noopener">Directions</a><a href="https://www.rhythmandbeatssa.com" target="_blank" rel="noopener">Tickets</a></div></article>
@@ -322,6 +328,8 @@ header.rooftop-hero .stat span{color:#a34a24;text-align:center}
 <article class="nye-card"><div class="nye-k">Comedy &amp; a Toast</div><h3>New Year&rsquo;s Eve at Upstage</h3><p>9pm&ndash;1am &middot; 4441 Walzem Rd &middot; $20 GA / 2 for $35<br>DJ, comedy, food, full bar &middot; Free midnight toast &middot; 21+</p><div class="nye-actions"><a href="https://www.google.com/maps/search/?api=1&query=4441%20Walzem%20Rd%20San%20Antonio%20TX" target="_blank" rel="noopener">Directions</a><a href="https://www.eventbrite.com/e/new-years-eve-at-upstage-comedy-lounge-tickets-2005731986364" target="_blank" rel="noopener">Tickets</a></div></article>
 <article class="nye-card"><div class="nye-k">Watch Night</div><h3>Antioch Missionary Baptist Church</h3><p>10pm &middot; 1001 N. Walters St &middot; Bring in 2027 in church</p><div class="nye-actions"><a href="https://www.google.com/maps/search/?api=1&query=1001%20N%20Walters%20St%20San%20Antonio%20TX" target="_blank" rel="noopener">Directions</a><a href="https://antiochsat.org/antioch-events-announcements-week-of-sunday-december-13-2026/" target="_blank" rel="noopener">Event page</a></div></article>
 <p class="nye-foot">Confirm tickets, hours &amp; parking before you go &middot; Drink responsibly</p>
+</div>
+</details>
 </section>
 
 <section class="dreamers-feature" id="dreamers-archive" aria-label="Featured Latoya's Pick: The Dreamer's Archive 01">
